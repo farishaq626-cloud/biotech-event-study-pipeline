@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "unit_of_observation": "security_trading_session",
+  "primary_security_identifier": "provider_stable_identifier",
+  "ticker_role": "historical_label_only",
+  "return_unit": "decimal_simple_return",
+  "primary_return": "total_return",
+  "required_fields": [
+    "provider",
+    "snapshot_id",
+    "source_record_id",
+    "security_id",
+    "ticker",
+    "trading_date",
+    "currency",
+    "exchange",
+    "total_return",
+    "return_basis",
+    "return_status"
+  ],
+  "optional_fields": ["close", "price_return", "volume"],
+  "allowed_return_basis": [
+    "provider_total_return",
+    "adjusted_close_derived",
+    "unadjusted_price"
+  ],
+  "allowed_return_status": [
+    "observed",
+    "missing",
+    "delisting",
+    "provider_flagged"
+  ],
+  "integrity_rules": [
+    "unique provider-snapshot-security-date key",
+    "strictly increasing trading dates within a series",
+    "single snapshot, currency, and exchange per security series",
+    "no weekend dates",
+    "total returns no lower than -1",
+    "unadjusted price returns never labelled total returns",
+    "event and estimation coverage evaluated in trading-session offsets"
+  ],
+  "public_release_rule": "No licensed row-level market data are committed; release code, queries where permitted, synthetic fixtures, contracts, and aggregate outputs only."
+}

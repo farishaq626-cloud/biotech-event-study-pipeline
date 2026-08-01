@@ -1,0 +1,11 @@
+{
+  "first_date": "1926-07-01",
+  "last_date": "2026-05-29",
+  "normalised_unit": "decimal_simple_return",
+  "retrieved_at": "2026-08-01T21:42:21.673271+00:00",
+  "row_count": 26253,
+  "schema_version": "1.0.0",
+  "sha256": "af8aec07d55c98caa15045a77b87455be68cb8847b2ee5bd03bf5c2c8a3f96e2",
+  "source_unit": "percent",
+  "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+}

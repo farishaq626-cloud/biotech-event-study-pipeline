@@ -1,0 +1,11 @@
+This fixture imitates the layout but contains no Fama-French observations.
+
+,Mkt-RF,SMB,HML,RF
+20250102, 1.00, 0.20,-0.10, 0.01
+20250103,-0.50, 0.10, 0.30, 0.01
+20250106, 0.20,-0.20, 0.10, 0.01
+20250107, 0.80, 0.30,-0.20, 0.01
+20250108,-0.30,-0.10, 0.20, 0.01
+20250109, 0.40, 0.20, 0.10, 0.01
+
+Copyright notice deliberately omitted because this is a synthetic fixture.

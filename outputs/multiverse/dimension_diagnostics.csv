@@ -1,0 +1,13 @@
+timing_rule,event_window,expected_return_model,scenario_specification_rows,mean_absolute_bias,mean_root_mean_squared_error,mean_sign_recovery_rate
+exchange_session_aware,"[-1, 1]",fama_french_3_factor,42,0.0032384185034555917,0.04891652032944143,0.8372222222222222
+exchange_session_aware,"[-1, 1]",market_adjusted,42,0.004673100015190831,0.050148171452118744,0.8344444444444444
+exchange_session_aware,"[0, 0]",fama_french_3_factor,42,0.0024058998206493427,0.026824081856496065,0.9172222222222223
+exchange_session_aware,"[0, 0]",market_adjusted,42,0.00330285200490355,0.027296879756410163,0.9149999999999999
+exchange_session_aware,"[0, 1]",fama_french_3_factor,42,0.003500071825131088,0.038229390883278626,0.8644444444444445
+exchange_session_aware,"[0, 1]",market_adjusted,42,0.004254161034132696,0.039098569241814304,0.8616666666666667
+naive_same_calendar_session,"[-1, 1]",fama_french_3_factor,42,0.0034077356137464884,0.04453032707073807,0.8488888888888888
+naive_same_calendar_session,"[-1, 1]",market_adjusted,42,0.005399831086303099,0.04626907323617672,0.8433333333333333
+naive_same_calendar_session,"[0, 0]",fama_french_3_factor,42,0.0487585087328143,0.06002822324037539,0.5
+naive_same_calendar_session,"[0, 0]",market_adjusted,42,0.04872635141507405,0.060455287913045594,0.5
+naive_same_calendar_session,"[0, 1]",fama_french_3_factor,42,0.0026318785727160844,0.0390191363623012,0.8675
+naive_same_calendar_session,"[0, 1]",market_adjusted,42,0.0037545225577845344,0.0400314502799261,0.8605555555555555

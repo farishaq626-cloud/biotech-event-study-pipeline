@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "factor_source": "Kenneth French Data Library: US Fama/French 3 Factors Daily",
+  "factor_source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "factor_unit_after_ingestion": "decimal_simple_return",
+  "simulation_seed_root": 20260801,
+  "security_count_initial": 250,
+  "pseudo_event_count_initial": 1000,
+  "effect_sizes": [-0.10, -0.05, -0.02, 0.00, 0.02, 0.05, 0.10],
+  "event_windows": [[0, 0], [0, 1], [-1, 1]],
+  "estimation_windows": [[-250, -30], [-180, -20]],
+  "primary_validation_metrics": [
+    "bias",
+    "root_mean_squared_error",
+    "interval_coverage",
+    "sign_recovery",
+    "null_false_positive_rate"
+  ],
+  "event_outcome_blinding": "No return for a reconstructed clinical event may be fetched or inspected during this stage."
+}

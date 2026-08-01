@@ -1,0 +1,124 @@
+{
+  "clinical_event_returns_accessed": 0,
+  "created_at": "2026-08-01T23:30:25.825475+00:00",
+  "factor_snapshot_sha256": "af8aec07d55c98caa15045a77b87455be68cb8847b2ee5bd03bf5c2c8a3f96e2",
+  "inputs": [
+    {
+      "bytes": 1925,
+      "path": "outputs/multiverse/specification_manifest.csv",
+      "sha256": "4619b8e5a555433552fb77939d08a25a35b29da63902bffca6b8c1634288cf25"
+    },
+    {
+      "bytes": 86412,
+      "path": "outputs/multiverse/multiverse_summary.csv",
+      "sha256": "8d0c850609abd8d2745c1086976ec499afc4348ede96574038db11bbeecb055b"
+    },
+    {
+      "bytes": 1519,
+      "path": "outputs/multiverse/dimension_diagnostics.csv",
+      "sha256": "3049adec003baad582e7ecd7b31e143bf53bb3afa3c74f8ca75b3b0e810762a0"
+    },
+    {
+      "bytes": 1157,
+      "path": "outputs/multiverse/integrity_audit.json",
+      "sha256": "cb605d04e66ad1d7832a34983083239909e422d4b6332ac36485b98d0d2e7585"
+    },
+    {
+      "bytes": 451,
+      "path": "data/provenance/fama_french_3_daily.json",
+      "sha256": "e05c96d722e7e0570dd2ae990d51787b64aa59c0f8cd76316a4eecb55fff8e67"
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 25390,
+      "path": "outputs/demo/figure1_specification_curve.pdf",
+      "sha256": "1d493c3abdad63995206f465e4650abe24fd09a39fd6e70edbc20e29c5a55434"
+    },
+    {
+      "bytes": 179321,
+      "path": "outputs/demo/figure1_specification_curve.png",
+      "sha256": "a75b0f8077543cb3a4e37809c1e3229c7a4ab5c2cbd52cf0950ae9467cdcf92b"
+    },
+    {
+      "bytes": 96000,
+      "path": "outputs/demo/figure1_specification_curve.svg",
+      "sha256": "558c3e3991e3376dcc574d8a6fcdb2e6f6bff04cbf5c7e93ec74529d11c4656a"
+    },
+    {
+      "bytes": 19453,
+      "path": "outputs/demo/figure2_timing_attenuation.pdf",
+      "sha256": "6004f3f49ae473b16f886e36c083b62c27cbd566907d84740bc218a7dcdad0bf"
+    },
+    {
+      "bytes": 250471,
+      "path": "outputs/demo/figure2_timing_attenuation.png",
+      "sha256": "5425ec1582e4539d74db981c1b45fb9f19ba2910dc60accce1a8e41115ea7b9a"
+    },
+    {
+      "bytes": 69482,
+      "path": "outputs/demo/figure2_timing_attenuation.svg",
+      "sha256": "fa4f71f0e8506ea032875dfdb83c967f354d31aa99ee61bfb597b494092edabd"
+    },
+    {
+      "bytes": 22295,
+      "path": "outputs/demo/figure3_sign_recovery_heatmap.pdf",
+      "sha256": "c8990a0e2b83891cdef460d7016275eb4f20da528eb9076aeed796d317bb18c9"
+    },
+    {
+      "bytes": 268611,
+      "path": "outputs/demo/figure3_sign_recovery_heatmap.png",
+      "sha256": "212b11d2c019a62c32f15eb129b148c47070f36f7355de33bf5e342eea426c9c"
+    },
+    {
+      "bytes": 81330,
+      "path": "outputs/demo/figure3_sign_recovery_heatmap.svg",
+      "sha256": "b491fcf809b5b26a1d8fa18fce5ad6de7244fdf306e46998ae85015f6cc3d942"
+    },
+    {
+      "bytes": 1367,
+      "path": "outputs/demo/FIGURE_CAPTIONS.md",
+      "sha256": "016ee436423cb36f9b6e1bf09c08fb260e45a2d3a4e666865ff8295a1b7b758a"
+    },
+    {
+      "bytes": 359,
+      "path": "outputs/demo/table1_simulation_design.csv",
+      "sha256": "a925e1d0ef073b814ce50b84c0a6a607908959ec5c62aa761f01011030cb9051"
+    },
+    {
+      "bytes": 438,
+      "path": "outputs/demo/table1_simulation_design.md",
+      "sha256": "26480dade55e3bb48866aa6490c39ebed19df2e665c52a55c5efe9ae96e68b5d"
+    },
+    {
+      "bytes": 945,
+      "path": "outputs/demo/table2_primary_diagnostics.csv",
+      "sha256": "c8750293d762779bde5944018331feb9700e308bf07883a556d7958240b2a8ac"
+    },
+    {
+      "bytes": 1142,
+      "path": "outputs/demo/table2_primary_diagnostics.md",
+      "sha256": "5027ed7b9f41f66edcff4df129aa4640ae0cd5e91c09f9891bfb165078be97d9"
+    },
+    {
+      "bytes": 335,
+      "path": "outputs/demo/table3_integrity_audit.csv",
+      "sha256": "6bc64ad15f7a97082d742368d6df9cb960fdea90b657e687153cbff77cc6bbc1"
+    },
+    {
+      "bytes": 410,
+      "path": "outputs/demo/table3_integrity_audit.md",
+      "sha256": "5eb204b3bfd90ccc5134f46e29385a76c8a030fea07cd825344d3ed7482bdb2b"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "software": {
+    "matplotlib": "3.11.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "python": "3.14.6"
+  },
+  "source_integrity_status": "PASS",
+  "specification_manifest_sha256": "21760af7c1c559502063c3d7b6b748c530c1bea2a136c34dbe3a5ed90dcb381a",
+  "status": "PASS"
+}

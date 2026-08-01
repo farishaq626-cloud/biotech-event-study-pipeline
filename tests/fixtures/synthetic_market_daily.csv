@@ -1,0 +1,7 @@
+provider,snapshot_id,source_record_id,security_id,ticker,trading_date,currency,exchange,close,total_return,price_return,volume,return_basis,return_status
+SYNTHETIC,snapshot-001,row-001,SEC-001,SYN,2025-01-02,USD,NASDAQ,10.00,0.0100,0.0100,1000,provider_total_return,observed
+SYNTHETIC,snapshot-001,row-002,SEC-001,SYN,2025-01-03,USD,NASDAQ,10.20,0.0200,0.0200,1100,provider_total_return,observed
+SYNTHETIC,snapshot-001,row-003,SEC-001,SYN,2025-01-06,USD,NASDAQ,10.30,0.0098,0.0098,1200,provider_total_return,observed
+SYNTHETIC,snapshot-001,row-004,SEC-001,SYN,2025-01-07,USD,NASDAQ,10.50,0.0194,0.0194,1300,provider_total_return,observed
+SYNTHETIC,snapshot-001,row-005,SEC-001,SYN,2025-01-08,USD,NASDAQ,10.40,-0.0095,-0.0095,1250,provider_total_return,observed
+SYNTHETIC,snapshot-001,row-006,SEC-001,SYN,2025-01-09,USD,NASDAQ,10.45,0.0048,0.0048,1150,provider_total_return,observed

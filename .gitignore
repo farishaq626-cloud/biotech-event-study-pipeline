@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Raw or redistribution-restricted research data.
+data/raw/
+data/interim/
+data/processed/
+outputs/private/
+
+# Local research planning never belongs in the public repository.
+local/
+notes/
+roadmap/
+*.local.md
+
+# Credentials and local configuration.
+.env
+.env.*
+*.key
+*.pem
+*.token

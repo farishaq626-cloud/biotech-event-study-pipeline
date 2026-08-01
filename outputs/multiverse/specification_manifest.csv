@@ -1,0 +1,25 @@
+specification_id,event_window,estimation_window,expected_return_model,timing_rule,assigned_event_offset
+S001,"[0, 0]","[-250, -30]",market_adjusted,exchange_session_aware,0
+S002,"[0, 0]","[-250, -30]",market_adjusted,naive_same_calendar_session,-1
+S003,"[0, 0]","[-250, -30]",fama_french_3_factor,exchange_session_aware,0
+S004,"[0, 0]","[-250, -30]",fama_french_3_factor,naive_same_calendar_session,-1
+S005,"[0, 0]","[-180, -20]",market_adjusted,exchange_session_aware,0
+S006,"[0, 0]","[-180, -20]",market_adjusted,naive_same_calendar_session,-1
+S007,"[0, 0]","[-180, -20]",fama_french_3_factor,exchange_session_aware,0
+S008,"[0, 0]","[-180, -20]",fama_french_3_factor,naive_same_calendar_session,-1
+S009,"[0, 1]","[-250, -30]",market_adjusted,exchange_session_aware,0
+S010,"[0, 1]","[-250, -30]",market_adjusted,naive_same_calendar_session,-1
+S011,"[0, 1]","[-250, -30]",fama_french_3_factor,exchange_session_aware,0
+S012,"[0, 1]","[-250, -30]",fama_french_3_factor,naive_same_calendar_session,-1
+S013,"[0, 1]","[-180, -20]",market_adjusted,exchange_session_aware,0
+S014,"[0, 1]","[-180, -20]",market_adjusted,naive_same_calendar_session,-1
+S015,"[0, 1]","[-180, -20]",fama_french_3_factor,exchange_session_aware,0
+S016,"[0, 1]","[-180, -20]",fama_french_3_factor,naive_same_calendar_session,-1
+S017,"[-1, 1]","[-250, -30]",market_adjusted,exchange_session_aware,0
+S018,"[-1, 1]","[-250, -30]",market_adjusted,naive_same_calendar_session,-1
+S019,"[-1, 1]","[-250, -30]",fama_french_3_factor,exchange_session_aware,0
+S020,"[-1, 1]","[-250, -30]",fama_french_3_factor,naive_same_calendar_session,-1
+S021,"[-1, 1]","[-180, -20]",market_adjusted,exchange_session_aware,0
+S022,"[-1, 1]","[-180, -20]",market_adjusted,naive_same_calendar_session,-1
+S023,"[-1, 1]","[-180, -20]",fama_french_3_factor,exchange_session_aware,0
+S024,"[-1, 1]","[-180, -20]",fama_french_3_factor,naive_same_calendar_session,-1

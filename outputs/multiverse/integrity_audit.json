@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "all_estimates_are_finite": true,
+    "all_replicate_counts_match": true,
+    "estimate_count_matches_design": true,
+    "estimate_keys_are_unique": true,
+    "specification_count_is_24": true,
+    "summary_count_matches_design": true
+  },
+  "clinical_event_returns_accessed": 0,
+  "created_at": "2026-08-01T22:00:54.112611+00:00",
+  "diagnostic_groups": 12,
+  "duplicate_estimate_keys": 0,
+  "effect_sizes": [
+    -0.1,
+    -0.05,
+    -0.02,
+    0.0,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "estimates_expected": 50400,
+  "estimates_observed": 50400,
+  "factor_first_date": "2015-01-02",
+  "factor_last_date": "2025-12-31",
+  "factor_rows": 2766,
+  "factor_snapshot_sha256": "af8aec07d55c98caa15045a77b87455be68cb8847b2ee5bd03bf5c2c8a3f96e2",
+  "idiosyncratic_sds": [
+    0.015,
+    0.025,
+    0.04
+  ],
+  "replicates_per_scenario": 100,
+  "scenarios": 21,
+  "simulation_seed_root": 20260801,
+  "specification_manifest_sha256": "21760af7c1c559502063c3d7b6b748c530c1bea2a136c34dbe3a5ed90dcb381a",
+  "specifications": 24,
+  "status": "PASS",
+  "summaries_expected": 504,
+  "summaries_observed": 504
+}

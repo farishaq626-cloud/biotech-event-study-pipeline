@@ -1,0 +1,100 @@
+{
+  "acceptance_checks": {
+    "large_effect_sign_recovery_at_least_0.90": true,
+    "maximum_absolute_bias_at_most_0.005": true,
+    "minimum_interval_coverage_at_least_0.85": true,
+    "null_rejection_rate_at_most_0.10": true
+  },
+  "created_at": "2026-08-01T21:46:07.180180+00:00",
+  "design": "real_factor_semi_synthetic_single_day_smoke_test",
+  "estimation_window": [
+    -250,
+    -30
+  ],
+  "event_window": [
+    0,
+    0
+  ],
+  "factor_rows_in_study_period": 2766,
+  "factor_snapshot_sha256": "af8aec07d55c98caa15045a77b87455be68cb8847b2ee5bd03bf5c2c8a3f96e2",
+  "idiosyncratic_sd": 0.025,
+  "inference_note": "Normal-approximation smoke diagnostic; not the final confirmatory inference procedure.",
+  "replicates_per_effect": 250,
+  "results": [
+    {
+      "bias": -0.0024271423453700812,
+      "injected_effect": -0.1,
+      "interval_coverage": 0.924,
+      "mean_estimate": -0.10242714234537009,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.025959652489207133,
+      "sign_recovery_rate": 1.0
+    },
+    {
+      "bias": 0.0017302523837785303,
+      "injected_effect": -0.05,
+      "interval_coverage": 0.936,
+      "mean_estimate": -0.04826974761622147,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.02576995052338396,
+      "sign_recovery_rate": 0.972
+    },
+    {
+      "bias": -0.0014866713691078278,
+      "injected_effect": -0.02,
+      "interval_coverage": 0.94,
+      "mean_estimate": -0.021486671369107826,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.025290198974048505,
+      "sign_recovery_rate": 0.816
+    },
+    {
+      "bias": -0.00034948997608880557,
+      "injected_effect": 0.0,
+      "interval_coverage": 0.964,
+      "mean_estimate": -0.00034948997608880557,
+      "null_rejection_rate": 0.036,
+      "replicates": 250,
+      "root_mean_squared_error": 0.02494568701162628,
+      "sign_recovery_rate": null
+    },
+    {
+      "bias": 0.00023707038699094337,
+      "injected_effect": 0.02,
+      "interval_coverage": 0.932,
+      "mean_estimate": 0.020237070386990942,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.026166374259385027,
+      "sign_recovery_rate": 0.768
+    },
+    {
+      "bias": 6.818451115679497e-05,
+      "injected_effect": 0.05,
+      "interval_coverage": 0.952,
+      "mean_estimate": 0.0500681845111568,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.024944472740054898,
+      "sign_recovery_rate": 0.976
+    },
+    {
+      "bias": 0.0008075900543314532,
+      "injected_effect": 0.1,
+      "interval_coverage": 0.956,
+      "mean_estimate": 0.10080759005433146,
+      "null_rejection_rate": null,
+      "replicates": 250,
+      "root_mean_squared_error": 0.02482712730564605,
+      "sign_recovery_rate": 1.0
+    }
+  ],
+  "schema_version": "1.0.0",
+  "simulation_seed_root": 20260801,
+  "status": "PASS",
+  "study_period_first_date": "2015-01-02",
+  "study_period_last_date": "2025-12-31"
+}
